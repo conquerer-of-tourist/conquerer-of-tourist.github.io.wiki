@@ -1,3 +1,3 @@
-Welcome to the conquerer-of-tourist.github.io wiki!
+Welcome my website's wiki!
 
-## Hi there!
+## Hi there! This is my Website Wiki
